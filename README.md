@@ -30,14 +30,26 @@
 
 ## 快速安装
 
-直接克隆到你所用 Agent 的 `skills/` 目录即可（根目录即 Skill 结构，开箱即用）：
+根目录即标准 Skill 结构（含 `SKILL.md`、`references/`、`scripts/`），支持任意主流 Agent 平台直接克隆使用：
 
 ```bash
-git clone https://github.com/written-egg/ai-node-checker.git ~/.gemini/config/skills/ai-node-checker
+# 方式 1：跨平台通用（安装到当前项目，主流 Agent 均可自动识别）
+git clone https://github.com/written-egg/ai-node-checker.git .agents/skills/ai-node-checker
+
+# 方式 2：安装到全局（将 <skills_dir> 替换为下表中你所用工具的全局目录）
+git clone https://github.com/written-egg/ai-node-checker.git "<skills_dir>/ai-node-checker"
 ```
 
-- **Windows（Antigravity 全局）**：克隆到 `%USERPROFILE%\.gemini\config\skills\ai-node-checker`
-- **其他平台（Claude Code / Cursor / Codex 等）**：克隆到对应平台的 `skills/ai-node-checker` 目录即可
+**各主流 Agent 全局 `skills` 目录对照表：**
+
+| Agent 平台 | 全局 `skills` 目录（`<skills_dir>`） |
+| :--- | :--- |
+| **Antigravity / Gemini CLI** | `~/.gemini/config/skills`（Windows：`%USERPROFILE%\.gemini\config\skills`） |
+| **Claude Code** | `~/.claude/skills` |
+| **Codex** | `~/.codex/skills` |
+| **Cursor** | `~/.cursor/skills` |
+
+> **最省事用法**：也可以直接把本仓库链接 `https://github.com/written-egg/ai-node-checker` 发给你正在使用的 AI Agent，让它自动克隆到当前工具的 `skills/` 目录。
 
 ---
 
