@@ -1,0 +1,53 @@
+{
+  "name": "gcheck-app",
+  "version": "2.0.0",
+  "description": "多平台 AI 视角（Google / YouTube / Gemini / Claude / ChatGPT）与网络环境隐形泄漏体检工具（Windows / macOS / Linux）",
+  "type": "module",
+  "bin": {
+    "gcheck": "bin/gcheck.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "public",
+    "server.mjs",
+    "start.cmd",
+    "start.command",
+    "start.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "cli": "node bin/gcheck.mjs",
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Telecon-jp/gcheck-app.git"
+  },
+  "homepage": "https://github.com/Telecon-jp/gcheck-app#readme",
+  "bugs": {
+    "url": "https://github.com/Telecon-jp/gcheck-app/issues"
+  },
+  "keywords": [
+    "gemini",
+    "claude",
+    "chatgpt",
+    "google",
+    "clash",
+    "mihomo",
+    "sing-box",
+    "surge",
+    "v2ray",
+    "proxy",
+    "vpn",
+    "geo-restriction",
+    "ip-check",
+    "leak-test"
+  ],
+  "license": "MIT"
+}
