@@ -30,13 +30,24 @@
 
 ## 快速安装
 
-根目录即标准 Skill 结构（含 `SKILL.md`、`references/`、`scripts/`），支持任意主流 Agent 平台直接克隆使用：
+根目录即标准 Skill 结构（含 `SKILL.md`、`references/`、`scripts/`），支持任意主流 Agent 平台直接使用。
+
+### 方式一：发给你的 AI 一键安装（推荐）
+
+直接复制下面整段指令发给你正在使用的 AI Agent（Antigravity / Claude Code / Cursor / Codex 等）：
+
+```text
+请帮我安装这个 Agent Skill：https://github.com/written-egg/ai-node-checker
+请将其克隆到你当前平台的全局 skills 目录（ai-node-checker 文件夹），完成后运行 scripts/run_check.mjs --preflight 验证运行环境。
+```
+
+### 方式二：命令行手动安装
 
 ```bash
-# 方式 1：跨平台通用（安装到当前项目，主流 Agent 均可自动识别）
+# 跨平台通用（安装到当前项目，主流 Agent 均可自动识别）
 git clone https://github.com/written-egg/ai-node-checker.git .agents/skills/ai-node-checker
 
-# 方式 2：安装到全局（将 <skills_dir> 替换为下表中你所用工具的全局目录）
+# 或安装到全局（将 <skills_dir> 替换为下表中你所用工具的全局目录）
 git clone https://github.com/written-egg/ai-node-checker.git "<skills_dir>/ai-node-checker"
 ```
 
@@ -48,8 +59,6 @@ git clone https://github.com/written-egg/ai-node-checker.git "<skills_dir>/ai-no
 | **Claude Code** | `~/.claude/skills` |
 | **Codex** | `~/.codex/skills` |
 | **Cursor** | `~/.cursor/skills` |
-
-> **最省事用法**：也可以直接把本仓库链接 `https://github.com/written-egg/ai-node-checker` 发给你正在使用的 AI Agent，让它自动克隆到当前工具的 `skills/` 目录。
 
 ---
 
